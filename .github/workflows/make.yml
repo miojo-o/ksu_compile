@@ -56,7 +56,7 @@ jobs:
     - name: ksu_setup
       working-directory: ${{ env.KERNEL }}
       run: |
-        curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s 64833c005eca6a8dc3d73ec2d37d84c37e0d9ad2
+        curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s 9041b5402c80bf9585a9daec89bccd8070370d80
         
     - name: susfs_setup
       working-directory: ${{ env.KERNEL }}
