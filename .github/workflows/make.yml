@@ -56,7 +56,7 @@ jobs:
     - name: ksu_setup
       working-directory: ${{ env.KERNEL }}
       run: |
-        curl -LSs "https://raw.githubusercontent.com/Baka-SU/BakaSU/sync-up/kernel/setup.sh" | bash -s sync-up
+        curl -LSs "https://raw.githubusercontent.com/Baka-SU/BakaSU/dev/kernel/setup.sh" | bash -s dev
         
     - name: susfs_setup
       working-directory: ${{ env.KERNEL }}
@@ -64,8 +64,6 @@ jobs:
         git clone -b gki-android13-5.10 --single-branch https://gitlab.com/simonpunk/susfs4ksu.git
         
         cd ./susfs4ksu
-
-        git checkout ae19cafc490e4a28255d131e1b06d19aa47527a6
         
         cp ./kernel_patches/50_add_susfs_in_gki-android13-5.10.patch ../common/
         cp -r ./kernel_patches/fs/* ../common/fs/
